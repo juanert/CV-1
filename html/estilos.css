@@ -86,21 +86,6 @@ body{
 
 
 
-.section-principal{
-
-    background-color: whitesmoke;
-    background-imagen: linear-grandient(225, 225, 225, 0.8) url("Fondo-2.webp");
-    background-position: 46% 24%;
-    background-size: cover;
-    backface-visibility: visible;
-    background-repeat: no-repeat;
-    min-height: 400px;
-
-    
-
-}
-
-
 
 .hero {
 display:flex;
