@@ -455,7 +455,6 @@ background-color: #0046a0;}
   border-color: #ff6b1a;
 }
 
-/* Móvil */
 @media (max-width: 768px) {
   .perfil__contenedor {
     grid-template-columns: 1fr;
@@ -464,82 +463,7 @@ background-color: #0046a0;}
 }
 
 
-/* Separación respecto a la lista de estudios */
-.formulario {
-  margin-top: 3rem;
-}
 
-.formulario__titulo {
-  display: inline-block;
-  font-size: 1.5rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  font-style: italic;
-  color: #111;
-  border: 2px solid #111;
-  border-radius: 999px;
-  padding: 0.4rem 1.75rem;
-  margin-bottom: 1.5rem;
-}
-
-.formulario__form {
-  display: flex;
-  flex-direction: column;
-  gap: 0.9rem;
-}
-
-/* Estilos compartidos para inputs y textarea */
-.formulario__input,
-.formulario__textarea {
-  width: 100%;
-  font-family: inherit;
-  font-size: 0.95rem;
-  color: #111;
-  background-color: #fff;
-  border: 2px solid #111;
-  padding: 0.75rem 1.25rem;
-  outline: none;
-  transition: box-shadow 0.2s ease;
-}
-
-.formulario__input {
-  border-radius: 999px;
-}
-
-.formulario__textarea {
-  border-radius: 20px; /* En textarea 999px deforma los bordes */
-  resize: vertical;
-  min-height: 110px;
-}
-
-/* Efecto visual al hacer clic en un campo */
-.formulario__input:focus,
-.formulario__textarea:focus {
-  box-shadow: 4px 4px 0 #111;
-}
-
-/* Botón negro de alto contraste */
-.formulario__boton {
-  align-self: flex-start; /* Evita que se estire al 100% */
-  background-color: #111;
-  color: #fff;
-  font-family: inherit;
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.85rem 2rem;
-  border: 2px solid #111;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform 0.15s ease, background-color 0.2s ease;
-}
-
-.formulario__boton:hover {
-  background-color: #fff;
-  color: #111;
-  transform: translateY(-2px);
-}
 
 
 .descripcion-proyectos{
